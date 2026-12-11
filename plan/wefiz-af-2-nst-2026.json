@@ -11,8 +11,8 @@
  "tryb": "nst",
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "changedAt": "2026-11-18T13:53:56.065Z",
- "checkedAt": "2026-12-09T22:01:13.975Z",
+ "changedAt": "2026-12-10T22:14:29.369Z",
+ "checkedAt": "2026-12-10T23:46:16.268Z",
  "groups": {
   "E60": {
    "odd": [
@@ -2933,6 +2933,6 @@
     }
    ]
   },
-  "updatedAt": "2026-12-04T06:08:46.525Z"
+  "updatedAt": "2026-12-10T22:23:49.281Z"
  }
 }
